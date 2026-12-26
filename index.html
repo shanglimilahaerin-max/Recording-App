@@ -52,7 +52,7 @@
 
       <div class="section-line"><h3>Pistas</h3><button class="text-btn" id="addTrackText">＋ Añadir pista</button></div>
       <div class="timeline card">
-        <div class="ruler" id="ruler"><span>00:00</span><span>00:10</span><span>00:20</span><span>00:30</span><span>00:40</span></div>
+        <div class="ruler" id="ruler"><span class="ruler-label">TIEMPO</span><div class="ruler-scale" id="rulerScale"><span>00:00</span><span>00:10</span><span>00:20</span><span>00:30</span><span>00:40</span></div></div>
         <div class="edit-toolbar" aria-label="Herramientas de edición">
           <button id="cutBtn" disabled>✂ Cortar</button>
           <button id="deleteBtn" disabled>⌫ Eliminar</button>
@@ -106,7 +106,7 @@
         <div class="effect-row"><label for="pitch">Pitch</label><input id="pitch" type="range" min="0" max="100" value="0"><output>0%</output></div>
         <p class="hint">Reverb, delay, chorus y eco afectan la escucha en vivo cuando activas el micrófono. La toma grabada se conserva limpia. Pitch no está implementado como cambio real de tono.</p>
       </div>
-      <div class="bottom-actions"><button class="secondary" id="saveBtn">Guardar proyecto</button><button class="primary" id="exportBtn">Exportar toma</button></div>
+      <div class="bottom-actions"><button class="secondary" id="saveBtn">Guardar proyecto</button><button class="secondary" id="exportProjectBtn">Exportar proyecto</button><button class="primary" id="exportBtn">Exportar toma</button></div>
       <p class="footnote">Consejo: permite el acceso al micrófono cuando el navegador lo solicite. Usa HTTPS (GitHub Pages) para grabar.</p>
     </section>
 

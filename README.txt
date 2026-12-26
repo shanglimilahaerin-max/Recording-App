@@ -38,3 +38,11 @@ INSTALAR EN ANDROID (PWA)
 5. Confirma. El icono My Studio aparecerá en la pantalla de inicio.
 
 La instalación PWA requiere HTTPS y que manifest.webmanifest, service-worker.js e icons estén publicados en la raíz del sitio. La primera carga necesita internet; algunas funciones de audio y la importación/decodificación siguen dependiendo del soporte del navegador.
+
+
+ACTUALIZACIÓN DE CONSERVACIÓN
+- La selección de carril queda activa al tocar la fila.
+- Regla, cursor y zona de onda comparten el mismo origen temporal (00:00).
+- Guardar proyecto conserva audio y letra en el almacenamiento local.
+- Exportar proyecto descarga un archivo .mystudio.json con las pistas, fragmentos y letra incluidos.
+- Al actualizar GitHub Pages, reemplaza también service-worker.js para renovar la caché.

@@ -18,3 +18,13 @@
 .lyrics-card{padding:14px}
 .lyrics-card label{display:block;font-size:12px;font-weight:700;margin-bottom:10px}
 .lyrics-card textarea{width:100%;min-height:150px;resize:vertical;border:1px solid #eadfe7;border-radius:13px;padding:13px;font:14px/1.5 'DM Sans',Arial,sans-serif;color:var(--ink);background:#fffafd;outline-color:var(--pink)}
+
+/* Alineación común de escala, ondas y cursor: columna de nombre + separación */
+.timeline{--label-col:78px;--track-gap:8px;--timeline-pad:12px}
+.ruler{display:grid;grid-template-columns:calc(var(--label-col) + var(--track-gap)) minmax(0,1fr);gap:0;padding:0 0 10px;border-bottom:1px solid var(--line);align-items:end}
+.ruler-label{font-size:8px;color:#c2b8c1;letter-spacing:.5px}
+.ruler-scale{display:flex;justify-content:space-between;min-width:0;padding:0 1px}
+.playhead{left:calc(var(--timeline-pad) + var(--label-col) + var(--track-gap));width:2px;pointer-events:auto}
+.track{touch-action:pan-y}
+.bottom-actions{flex-wrap:wrap}
+.bottom-actions button{min-width:calc(50% - 6px)}
