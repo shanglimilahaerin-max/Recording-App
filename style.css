@@ -4,38 +4,4 @@
 
 /* Edición de clips, cursor y creador de FX */
 .timeline{touch-action:pan-y}.ruler{cursor:crosshair;user-select:none}.tracks{min-height:96px}.track{grid-template-columns:78px 1fr;position:relative}.wave{cursor:grab;touch-action:pan-y;user-select:none}.wave.dragging{cursor:grabbing;outline:2px solid #ff78b6}.clip-offset{font-size:8px;color:#d94c91;display:block;margin-top:2px}.playhead{left:0;top:25px;bottom:10px;width:2px;background:#ff2f91;z-index:3;cursor:ew-resize;touch-action:none}.playhead:before{content:"";position:absolute;top:-5px;left:-5px;width:12px;height:12px;border-radius:50%;background:#ff2f91}.custom-fx{padding:14px}.fx-builder>input{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit;font-size:12px;outline-color:#ff78b6}.fx-knobs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.fx-knobs label{font-size:10px;font-weight:700;color:#6d6570}.fx-knobs input{display:block;width:100%;accent-color:var(--pink);margin-top:7px}.fx-knobs output{font-weight:400;color:#aaa;float:right}.fx-preset{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-top:1px solid var(--line)}.fx-preset b{font-size:11px}.fx-preset small{display:block;font-size:9px;color:#aaa;margin-top:3px}.fx-preset button{border:0;border-radius:8px;background:#fff0f7;color:var(--pink);padding:7px 9px;font-size:10px}.cursor-help{font-size:9px;color:#aaa;margin:7px 1px 0}
-
-
-/* My Studio update: lyrics, project library and take management */
-.lyrics-card{padding:14px}
-.lyrics-card label{display:block;font-size:12px;font-weight:700;margin-bottom:9px}
-.lyrics-card textarea{display:block;width:100%;min-height:170px;resize:vertical;border:1px solid #f0d8e5;border-radius:12px;padding:12px;font:14px/1.65 'DM Sans',Arial,sans-serif;color:var(--ink);outline-color:var(--pink);background:#fffafd}
-.track-title{display:block;width:100%;min-width:0;border:0;border-bottom:1px solid #f5dce9;background:transparent;padding:3px 0;color:var(--ink);font:700 10px 'DM Sans',Arial,sans-serif}
-.track-action{border:0;background:#fff0f7;color:var(--pink);border-radius:6px;padding:4px 6px;font-size:9px;margin-top:5px}
-.project-card{gap:10px;align-items:flex-start}
-.project-meta{min-width:0;flex:1}
-.project-buttons{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
-.project-card button{font-size:9px;padding:8px 7px}
-.bottom-actions button:disabled{opacity:.6}
-@media(max-width:420px){.project-card{display:block}.project-buttons{justify-content:flex-start;margin-top:10px}.bottom-actions button{font-size:10px}}
-/* Cabezal de reproducción: arrastrable con dedo o ratón. */
-.playhead{pointer-events:auto;touch-action:none;z-index:6}
-.timeline{touch-action:pan-y}
-.ruler{touch-action:none}
-/* Cabezal de reproducción: arrastrable con dedo o ratón. */
-.playhead{pointer-events:auto;touch-action:none;z-index:6}
-.timeline{touch-action:pan-y}
-.ruler{touch-action:none}
-
-/* Herramientas de edición multipista */
-.edit-toolbar{display:flex;gap:6px;padding:9px;margin:0 0 6px;justify-content:space-between;flex-wrap:wrap}
-.edit-toolbar button{flex:1;min-width:68px;border:0;border-radius:9px;padding:10px 5px;background:#fff0f7;color:#d92b83;font-size:11px;font-weight:700}
-.edit-toolbar button:disabled{opacity:.35;color:#888}
-.edit-help{font-size:9px;line-height:1.45;color:#999;margin:0 2px 8px}
-.track.selected{background:#fff5fa;outline:1px solid #ff9ecb;border-radius:9px;padding-left:5px;padding-right:5px}
-.track.selected .track-info:before{content:"PISTA SELECCIONADA";display:block;color:#e34b99;font-size:7px;letter-spacing:.5px;font-weight:800;margin-bottom:3px}
-/* Alineación del cero con el inicio real de los carriles */
-.ruler{padding-left:86px;}
-.playhead{left:98px;}
-.lane-placeholder{display:flex;align-items:center;justify-content:center;height:100%;font-size:10px;color:#d94c91;background:#fff7fb;border:1px dashed #f5b4d3;border-radius:7px;}
-.empty-lane .wave{background:#fff9fc;}
+.edit-toolbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.edit-toolbar button{border:1px solid #ffd1e6;background:#fff5fa;color:#d92d83;border-radius:9px;padding:9px 3px;font-size:10px;font-weight:700;min-width:0}.edit-toolbar button:disabled{opacity:.38;color:#999;background:#f6f4f6;border-color:#eee}.track{cursor:pointer;border:1px solid transparent;border-radius:10px;padding:9px 5px}.track.selected{background:#fff5fa;border-color:#ffb6d8}.wave.empty-wave{display:grid;place-items:center;background:#faf8fa;border:1px dashed #e8dce4;color:#b8aeb7;font-size:10px}.wave.has-audio{touch-action:pan-y}.playhead{pointer-events:auto}
