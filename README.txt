@@ -28,3 +28,13 @@ FORMATOS
 - Los archivos importados deben ser audio compatible con el decodificador del navegador. WAV y MP3 suelen ser opciones más compatibles; algunos M4A/OGG dependen del dispositivo.
 - Importar requiere que el navegador pueda decodificar el archivo.
 - Los proyectos y audios se guardan localmente en este dispositivo. No se sincronizan con GitHub ni entre dispositivos.
+
+
+INSTALAR EN ANDROID (PWA)
+1. Publica todos los archivos y la carpeta icons en la raíz de GitHub Pages.
+2. Abre la dirección HTTPS de My Studio en Google Chrome (no en la vista previa de GitHub).
+3. Espera unos segundos y recarga la página una vez.
+4. Abre el menú ⋮ de Chrome y elige “Instalar aplicación” o “Añadir a pantalla principal”.
+5. Confirma. El icono My Studio aparecerá en la pantalla de inicio.
+
+La instalación PWA requiere HTTPS y que manifest.webmanifest, service-worker.js e icons estén publicados en la raíz del sitio. La primera carga necesita internet; algunas funciones de audio y la importación/decodificación siguen dependiendo del soporte del navegador.

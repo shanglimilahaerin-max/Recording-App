@@ -154,3 +154,10 @@ $("customChorus").addEventListener("input",e=>{$("chorus").value=e.target.value;
 $("customEcho").addEventListener("input",e=>{$("delay").value=e.target.value;updateMonitorFx()});$("saveFxBtn").onclick=saveFx;$("newFxBtn").onclick=()=>{$("fxName").value="";["customReverb","customDelay","customChorus","customEcho"].forEach(id=>{$(id).value=0;$(id).nextElementSibling.value="0%"})};$("settingsBtn").onclick=()=>toast("Los ajustes generales llegarán en una próxima versión");$("projectMenu").onclick=()=>toast("Cambia el nombre tocando el título del proyecto");
 $("acapellaBtn").onclick=()=>importAudio("acapella");$("instrumentalBtn").onclick=()=>importAudio("instrumental");$("importAudioBtn").onclick=()=>importAudio("file");$("audioFileInput").onchange=e=>handleAudioImport(e.target.files?.[0],e.target.dataset.kind||"file");
 renderTracks();renderFx();updatePlayhead(0);
+
+// Instalación como aplicación web progresiva (PWA) en Android/Chrome
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js").catch(err => console.warn("No se pudo registrar el modo instalable:", err));
+  });
+}
