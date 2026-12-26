@@ -26,3 +26,16 @@
 .playhead{pointer-events:auto;touch-action:none;z-index:6}
 .timeline{touch-action:pan-y}
 .ruler{touch-action:none}
+
+/* Herramientas de edición multipista */
+.edit-toolbar{display:flex;gap:6px;padding:9px;margin:0 0 6px;justify-content:space-between;flex-wrap:wrap}
+.edit-toolbar button{flex:1;min-width:68px;border:0;border-radius:9px;padding:10px 5px;background:#fff0f7;color:#d92b83;font-size:11px;font-weight:700}
+.edit-toolbar button:disabled{opacity:.35;color:#888}
+.edit-help{font-size:9px;line-height:1.45;color:#999;margin:0 2px 8px}
+.track.selected{background:#fff5fa;outline:1px solid #ff9ecb;border-radius:9px;padding-left:5px;padding-right:5px}
+.track.selected .track-info:before{content:"PISTA SELECCIONADA";display:block;color:#e34b99;font-size:7px;letter-spacing:.5px;font-weight:800;margin-bottom:3px}
+/* Alineación del cero con el inicio real de los carriles */
+.ruler{padding-left:86px;}
+.playhead{left:98px;}
+.lane-placeholder{display:flex;align-items:center;justify-content:center;height:100%;font-size:10px;color:#d94c91;background:#fff7fb;border:1px dashed #f5b4d3;border-radius:7px;}
+.empty-lane .wave{background:#fff9fc;}

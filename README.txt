@@ -38,3 +38,12 @@ Cursor y edición de tiempo
 - Al reproducir, el cursor avanza en tiempo real. La reproducción comienza desde la posición actual del cursor y respeta las posiciones de las pistas.
 - Al grabar, el cursor avanza junto con la toma. Las nuevas tomas comienzan en la posición donde estaba el cursor al iniciar la grabación.
 - La línea de tiempo visible representa 40 segundos; el cursor se mantiene dentro de esa escala visual.
+
+
+HERRAMIENTAS DE EDICIÓN
+- Selecciona una pista desde el botón Seleccionar o tocando su forma de onda.
+- Coloca el cursor dentro de la pista y pulsa Cortar para dividirla en dos clips en ese punto.
+- Eliminar quita la pista seleccionada.
+- Copiar conserva una copia temporal de la pista seleccionada.
+- Mueve el cursor y pulsa Pegar para insertar otra copia en esa posición.
+- Detén la grabación o reproducción antes de editar.
