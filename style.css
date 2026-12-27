@@ -28,3 +28,4 @@
 .track{touch-action:pan-y}
 .bottom-actions{flex-wrap:wrap}
 .bottom-actions button{min-width:calc(50% - 6px)}
+.edit-toolbar{grid-template-columns:repeat(5,minmax(0,1fr))}.clip-segment{touch-action:none;cursor:grab}.clip-segment.picked{border:2px solid #24212a;background:#ffc3df;z-index:2}.wave{height:46px}.wave:after{display:none}.fx-toggle{display:flex;align-items:center;gap:6px;white-space:nowrap}.fx-toggle input{width:18px;height:18px;accent-color:var(--pink)}

@@ -58,6 +58,7 @@
           <button id="deleteBtn" disabled>⌫ Eliminar</button>
           <button id="copyBtn" disabled>▢ Copiar</button>
           <button id="pasteBtn" disabled>▣ Pegar</button>
+          <button id="undoBtn" disabled>↶ Deshacer</button>
         </div>
         <div id="tracks" class="tracks" aria-label="Carriles de audio">
           <div class="empty-tracks">Tus pistas aparecerán aquí.<br><small>Pulsa ● para grabar tu primera toma.</small></div>
@@ -72,7 +73,7 @@
       <div class="section-line"><h3>Monitorización</h3><span class="pill">EN VIVO</span></div>
       <div class="monitor card">
         <div class="monitor-row"><div><b>Escuchar micrófono</b><small>Independiente de la grabación</small></div><label class="switch"><input type="checkbox" id="monitorToggle"><span></span></label></div>
-        <div class="monitor-row"><div><b>Modo de escucha</b><small>El archivo original siempre queda limpio</small></div><select id="monitorMode"><option value="clean">Voz limpia</option><option value="fx">Voz con efectos</option></select></div>
+        <div class="monitor-row"><div><b>Modo de escucha</b><small>El archivo original siempre queda limpio</small></div><select id="monitorMode"><option value="clean">Voz limpia</option><option value="fx" selected>Voz con efectos</option></select></div>
         <p class="hint">Para escuchar el micrófono sin acople, conecta audífonos antes de activar la monitorización. El celular usará la salida de audio seleccionada por Android. La grabación original se guarda limpia.</p>
       </div>
 
@@ -98,13 +99,13 @@
         </div>
         <div id="fxPresets" class="fx-presets"><small class="hint">Crea y guarda tus propias combinaciones de efectos.</small></div>
       </div>
-      <div class="section-line"><h3>Efectos de monitorización</h3><span class="pill off">DESACTIVADOS</span></div>
+      <div class="section-line"><h3>Efectos de monitorización</h3><span class="pill off" id="fxPill">DESACTIVADOS</span></div>
       <div class="effects card">
-        <div class="effect-row"><label for="reverb">Reverb</label><input id="reverb" type="range" min="0" max="100" value="0"><output>0%</output></div>
-        <div class="effect-row"><label for="delay">Delay</label><input id="delay" type="range" min="0" max="100" value="0"><output>0%</output></div>
-        <div class="effect-row"><label for="chorus">Chorus</label><input id="chorus" type="range" min="0" max="100" value="0"><output>0%</output></div>
+        <div class="effect-row"><label class="fx-toggle"><input type="checkbox" id="reverbOn"> Reverb</label><input id="reverb" type="range" min="0" max="100" value="0"><output>0%</output></div>
+        <div class="effect-row"><label class="fx-toggle"><input type="checkbox" id="delayOn"> Delay / Eco</label><input id="delay" type="range" min="0" max="100" value="0"><output>0%</output></div>
+        <div class="effect-row"><label class="fx-toggle"><input type="checkbox" id="chorusOn"> Chorus</label><input id="chorus" type="range" min="0" max="100" value="0"><output>0%</output></div>
         <div class="effect-row"><label for="pitch">Pitch</label><input id="pitch" type="range" min="0" max="100" value="0"><output>0%</output></div>
-        <p class="hint">Reverb, delay, chorus y eco afectan la escucha en vivo cuando activas el micrófono. La toma grabada se conserva limpia. Pitch no está implementado como cambio real de tono.</p>
+        <p class="hint">Reverb, delay, chorus y eco se escuchan al reproducir y al monitorizar. La toma grabada se conserva limpia. Pitch no está implementado como cambio real de tono.</p>
       </div>
       <div class="bottom-actions"><button class="secondary" id="saveBtn">Guardar proyecto</button><button class="secondary" id="exportProjectBtn">Exportar proyecto</button><button class="primary" id="exportBtn">Exportar toma</button></div>
       <p class="footnote">Consejo: permite el acceso al micrófono cuando el navegador lo solicite. Usa HTTPS (GitHub Pages) para grabar.</p>
